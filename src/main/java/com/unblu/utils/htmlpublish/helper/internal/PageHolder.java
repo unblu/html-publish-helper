@@ -1,4 +1,4 @@
-package fr.jmini.utils.htmlpublish.helper.internal;
+package com.unblu.utils.htmlpublish.helper.internal;
 
 import java.nio.file.Path;
 import java.util.ArrayList;
@@ -7,8 +7,8 @@ import java.util.stream.Stream;
 
 import org.jsoup.nodes.Document;
 
-import fr.jmini.utils.htmlpublish.helper.ConfigurationPageOptions;
-import fr.jmini.utils.htmlpublish.helper.LinkToIndexHtmlStrategy;
+import com.unblu.utils.htmlpublish.helper.ConfigurationPageOptions;
+import com.unblu.utils.htmlpublish.helper.LinkToIndexHtmlStrategy;
 
 class PageHolder implements Link {
     private PageMapping pageMapping;

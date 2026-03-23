@@ -1,13 +1,13 @@
-package fr.jmini.utils.htmlpublish.helper.internal;
+package com.unblu.utils.htmlpublish.helper.internal;
 
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import fr.jmini.utils.htmlpublish.helper.ConfigurationCatalog;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationOptions;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationPageOptions;
+import com.unblu.utils.htmlpublish.helper.ConfigurationCatalog;
+import com.unblu.utils.htmlpublish.helper.ConfigurationOptions;
+import com.unblu.utils.htmlpublish.helper.ConfigurationPageOptions;
 
 class Parameters {
 

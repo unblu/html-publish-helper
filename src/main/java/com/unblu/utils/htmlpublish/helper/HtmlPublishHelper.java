@@ -1,6 +1,6 @@
-package fr.jmini.utils.htmlpublish.helper;
+package com.unblu.utils.htmlpublish.helper;
 
-import fr.jmini.utils.htmlpublish.helper.internal.Impl;
+import com.unblu.utils.htmlpublish.helper.internal.Impl;
 
 public class HtmlPublishHelper {
 

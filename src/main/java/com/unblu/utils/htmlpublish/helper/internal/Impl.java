@@ -1,4 +1,4 @@
-package fr.jmini.utils.htmlpublish.helper.internal;
+package com.unblu.utils.htmlpublish.helper.internal;
 
 import java.io.ByteArrayOutputStream;
 import java.io.File;
@@ -36,16 +36,17 @@ import org.jsoup.select.Elements;
 import org.yaml.snakeyaml.Yaml;
 import org.yaml.snakeyaml.error.YAMLException;
 
-import fr.jmini.utils.htmlpublish.helper.ConfigurationCatalog;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationCatalog.OutputAction;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationCatalog.Strategy;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationHolder;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationOptions;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationPage;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationPageOptions;
-import fr.jmini.utils.htmlpublish.helper.IndexHandling;
-import fr.jmini.utils.htmlpublish.helper.LinkToIndexHtmlStrategy;
-import fr.jmini.utils.htmlpublish.helper.RewriteStrategy;
+import com.unblu.utils.htmlpublish.helper.ConfigurationCatalog;
+import com.unblu.utils.htmlpublish.helper.ConfigurationCatalog.OutputAction;
+import com.unblu.utils.htmlpublish.helper.ConfigurationCatalog.Strategy;
+import com.unblu.utils.htmlpublish.helper.ConfigurationHolder;
+import com.unblu.utils.htmlpublish.helper.ConfigurationOptions;
+import com.unblu.utils.htmlpublish.helper.ConfigurationPage;
+import com.unblu.utils.htmlpublish.helper.ConfigurationPageOptions;
+import com.unblu.utils.htmlpublish.helper.IndexHandling;
+import com.unblu.utils.htmlpublish.helper.LinkToIndexHtmlStrategy;
+import com.unblu.utils.htmlpublish.helper.RewriteStrategy;
+
 import fr.jmini.utils.pathorder.AbsolutePathComparator;
 import fr.jmini.utils.pathorder.Order;
 import fr.jmini.utils.pathorder.Pages;

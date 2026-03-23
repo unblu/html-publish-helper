@@ -1,4 +1,4 @@
-package fr.jmini.utils.htmlpublish.helper.internal;
+package com.unblu.utils.htmlpublish.helper.internal;
 
 import java.nio.file.Path;
 

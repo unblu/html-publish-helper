@@ -1,4 +1,4 @@
-package fr.jmini.utils.htmlpublish.helper;
+package com.unblu.utils.htmlpublish.helper;
 
 import java.nio.file.Path;
 import java.util.ArrayList;

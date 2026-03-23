@@ -1,9 +1,9 @@
-package fr.jmini.utils.htmlpublish.helper.internal;
+package com.unblu.utils.htmlpublish.helper.internal;
 
 import java.nio.file.Path;
 import java.util.List;
 
-import fr.jmini.utils.htmlpublish.helper.ConfigurationPageOptions;
+import com.unblu.utils.htmlpublish.helper.ConfigurationPageOptions;
 
 class PageMapping {
     private Path inputFile;

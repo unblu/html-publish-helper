@@ -171,7 +171,7 @@ The library is hosted on maven central.
 .Maven coordinates of the library
 ----
 <dependency>
-  <groupId>fr.jmini.utils</groupId>
+  <groupId>com.unblu.utils</groupId>
   <artifactId>html-publish-helper</artifactId>
   <version>{last-stable-version}</version>
 </dependency>

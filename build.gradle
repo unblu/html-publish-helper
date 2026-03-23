@@ -23,7 +23,7 @@ wrapper {
     gradleVersion = '7.3.3'
 }
 
-group = 'fr.jmini.utils'
+group = 'com.unblu.utils'
 
 java {
     toolchain {
@@ -106,7 +106,7 @@ publishing {
 }
 
 nexusPublishing {
-    packageGroup = 'fr.jmini'
+    packageGroup = 'com.unblu'
     repositories {
         sonatype {
             username = project.findProperty('sonatypeUser') ?: ''

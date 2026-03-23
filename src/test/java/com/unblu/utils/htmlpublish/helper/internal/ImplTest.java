@@ -1,4 +1,4 @@
-package fr.jmini.utils.htmlpublish.helper.internal;
+package com.unblu.utils.htmlpublish.helper.internal;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
@@ -19,17 +19,17 @@ import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
 import org.junit.jupiter.api.Test;
 
-import fr.jmini.utils.htmlpublish.helper.ConfigurationCatalog;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationCatalog.OutputAction;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationCatalog.Strategy;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationHolder;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationOptions;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationPage;
-import fr.jmini.utils.htmlpublish.helper.ConfigurationPageOptions;
-import fr.jmini.utils.htmlpublish.helper.IndexHandling;
-import fr.jmini.utils.htmlpublish.helper.LinkToIndexHtmlStrategy;
-import fr.jmini.utils.htmlpublish.helper.RewriteStrategy;
-import fr.jmini.utils.htmlpublish.helper.internal.Impl.HrefHolder;
+import com.unblu.utils.htmlpublish.helper.ConfigurationCatalog;
+import com.unblu.utils.htmlpublish.helper.ConfigurationCatalog.OutputAction;
+import com.unblu.utils.htmlpublish.helper.ConfigurationCatalog.Strategy;
+import com.unblu.utils.htmlpublish.helper.ConfigurationHolder;
+import com.unblu.utils.htmlpublish.helper.ConfigurationOptions;
+import com.unblu.utils.htmlpublish.helper.ConfigurationPage;
+import com.unblu.utils.htmlpublish.helper.ConfigurationPageOptions;
+import com.unblu.utils.htmlpublish.helper.IndexHandling;
+import com.unblu.utils.htmlpublish.helper.LinkToIndexHtmlStrategy;
+import com.unblu.utils.htmlpublish.helper.RewriteStrategy;
+import com.unblu.utils.htmlpublish.helper.internal.Impl.HrefHolder;
 
 class ImplTest {
     private static final Path INPUT_FOLDER = Paths.get("src/test/resources/input");
