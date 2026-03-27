@@ -20,12 +20,16 @@ plugins {
 }
 
 wrapper {
-    gradleVersion = '7.3.3'
+    gradleVersion = '8.12'
 }
 
 group = 'com.unblu.utils'
 
 java {
+    withJavadocJar()
+    withSourcesJar()
+
+    compileJava.options.encoding = "UTF-8"
     toolchain {
         languageVersion = JavaLanguageVersion.of(8)
     }
@@ -33,16 +37,6 @@ java {
 
 repositories {
     mavenCentral()
-}
-
-task sourcesJar(type: Jar, dependsOn: classes) {
-    classifier = 'sources'
-    from sourceSets.main.allSource
-}
-
-task javadocJar(type: Jar) {
-    from javadoc
-    classifier = 'javadoc'
 }
 
 signing {
@@ -99,8 +93,6 @@ publishing {
                 }
             }
             from components.java
-            artifact sourcesJar
-            artifact javadocJar
         }
     }
 }
